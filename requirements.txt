@@ -1,0 +1,8 @@
+gradio
+plotly
+numpy
+pandas
+scipy
+matplotlib
+networkx
+pillow
